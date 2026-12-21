@@ -1,6 +1,6 @@
 # [NijiLingo Style](https://kohei25-gif.github.io/nijilingo-style/)
 
-## AIに書かせた応募書類を、そのまま出せなかったことはありませんか。
+## AIに書かせた書類や課題、論文を、そのまま出せなかったことはありませんか。
 
 論文、応募書類、会社の書類などの長い文章を、自分が書いたように、AIっぽくなく作れる無料のツールです。
 
@@ -34,13 +34,9 @@ NijiLingo Style はこうした「どこから話すか」「どこで文を切�
 
 論文、応募書類、報告書、X・Instagram・LinkedIn の投稿など、これまで自分で書いた文章を見本として渡しておきます。日本語と英語に対応しています。
 
-### 原稿を直す
+### あなたの書き方にする
 
-読みづらい表現や、AIがよく使う決まった言い回しを直します。そのあと、結論から書くか理由から書くか、どこで文を切るかなどを、原稿と同じ種類の見本に合わせます。直した所は前と後を並べて見られます。数字・名前・文献の番号が変わった直しは、自動で元に戻します。
-
-### 一から書く
-
-箇条書きのメモや要点から、あなたの書き方に合わせた下書きを作ります。
+メモや要点から書かせることも、AIに書かせた原稿を渡すこともできます。どちらも、読みづらい表現や、AIがよく使う決まった言い回しを書き換えます。そのあと、結論から書くか理由から書くか、どこで文を切るかなどを、同じ種類の見本に合わせます。変えた所は前と後を並べて見られます。数字・名前・文献の番号が変わった所は、自動で元に戻します。
 
 ### 原稿を見本に加える
 
@@ -70,7 +66,7 @@ NijiLingo Style はこうした「どこから話すか」「どこで文を切�
 
 **数字や文献の番号が勝手に書き換わりませんか？**
 
-直し終わったあとで、元の原稿と比べます。数字、名前、文献の番号が変わっていたら、その箇所は元に戻します。
+書き換えたあとで、元の原稿と比べます。数字、名前、文献の番号が変わっていたら、その箇所は元に戻します。
 
 **どんな文章に使えますか？**
 
@@ -78,7 +74,7 @@ NijiLingo Style はこうした「どこから話すか」「どこで文を切�
 
 ---
 
-## Have you ever hesitated to submit an application that AI wrote for you?
+## Have you ever hesitated to submit a document, an assignment, or a paper that AI wrote for you?
 
 A free tool for writing long documents, such as papers, applications, and work reports, in your own style, without sounding like AI.
 
@@ -112,13 +108,9 @@ NijiLingo Style matches these habits (what you state first, and where you break 
 
 Provide pieces you have already written: papers, applications, reports, or posts for X, Instagram, and LinkedIn, in English or Japanese.
 
-### Edit a draft
+### Get it in your style
 
-First, it fixes awkward wording and common AI phrasing. Next, it adjusts the order of ideas and sentence breaks to match your samples of the same document type. You can view every change side by side. If a number, name, or citation number changes during editing, it is reverted automatically.
-
-### Write from notes
-
-Turn rough notes or bullet points into a first draft written in your style.
+Start from rough notes, or hand over a draft that AI wrote for you. Either way, it first rewrites awkward wording and common AI phrasing. Next, it adjusts the order of ideas and sentence breaks to match your samples of the same document type. You can view every change side by side. If a number, name, or citation number changes, it is reverted automatically.
 
 ### Save what you keep
 
