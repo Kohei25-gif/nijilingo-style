@@ -1,13 +1,13 @@
-# NijiLingo 利用条件
+# NijiLingo Style 利用条件
 
-2026年11月26日版
+2026年12月22日版
 
-NijiLingo をダウンロード、インストール、または使用したときは、この利用条件に同意したものとします。同意しない場合は、使用しないでください。
+NijiLingo Style をダウンロード、インストール、または使用したときは、この利用条件に同意したものとします。同意しない場合は、使用しないでください。
 
 ## 1. 用語
 
-- 「本ソフトウェア」：提供者が、このリポジトリの Releases で配布する NijiLingo の配布ファイル一式（更新版を含みます）。
-- 「提供者」：NijiLingo を提供する者（連絡先：work@benystudio.net）。
+- 「本ソフトウェア」：提供者が、このリポジトリの Releases で配布する NijiLingo Style の配布ファイル一式（更新版を含みます）。
+- 「提供者」：NijiLingo Style を提供する者（連絡先：work@benystudio.net）。
 - 「本特許」：日本国特許第7873950号（発明の名称：多次元言語パラメータ制御型入力処理装置、入力処理方法、入力処理プログラムおよび記録媒体）、ならびに、これと優先権の基礎を同じくする、またはこれに由来する、国内外の特許出願および特許。
 
 ## 2. 許可すること
@@ -15,7 +15,7 @@ NijiLingo をダウンロード、インストール、または使用したと�
 提供者は、利用者に対し、次の範囲に限って、本ソフトウェアの使用を無償で許可します。この許可は、非独占で、譲渡も再許諾もできません。
 
 - 本ソフトウェアを、改変せずに使うこと。
-- 利用者自身のため、または利用者が所属する組織の内部で、返信の下書きを作るために使うこと。個人でも仕事でも使えます。
+- 利用者自身のため、または利用者が所属する組織の内部で、文章の下書きを作り、直すために使うこと。個人でも仕事でも使えます。
 
 本ソフトウェアは、本特許の技術を使っています。上の範囲で本ソフトウェアを使うために必要な限度で、本特許の実施も許可します。それを超える本特許の実施は、許可していません。
 
@@ -49,13 +49,13 @@ NijiLingo をダウンロード、インストール、または使用したと�
 
 ## 7. 保証と責任
 
-本ソフトウェアは、無償で、「そのまま」提供します。動き方や、作った返信の内容について、保証はしません。送る文を決めるのは、使う人自身です。
+本ソフトウェアは、無償で、「そのまま」提供します。動き方や、作った文章・直した文章の内容について、保証はしません。出す文を決めるのは、使う人自身です。
 
 提供者の故意または重大な過失による場合を除き、提供者が負う責任は、利用者に現実に生じた通常かつ直接の損害に限ります。
 
 ## 8. 同梱しているほかのソフトウェア
 
-同梱している形態素解析の辞書とライブラリ（kuromojin の MIT ライセンスと辞書の Apache-2.0 ライセンスを含む）は、それぞれのライセンスに従います（配布ファイルの `runtime/node_modules` と `runtime/THIRD_PARTY_NOTICES.txt` にあります）。この利用条件は、それらのライセンスが与える権利を狭めるものではありません。
+同梱している形態素解析の辞書とライブラリ（kuromojin の MIT ライセンスと辞書の Apache-2.0 ライセンスを含む）は、それぞれのライセンスに従います（配布ファイルの `scripts/node_modules` と `scripts/THIRD_PARTY_NOTICES.txt` にあります）。この利用条件は、それらのライセンスが与える権利を狭めるものではありません。
 
 ## 9. 準拠法と管轄
 
@@ -67,13 +67,13 @@ NijiLingo をダウンロード、インストール、または使用したと�
 
 ## Terms of use (English translation; the Japanese text above governs)
 
-Version of 26 November 2026
+Version of 22 December 2026
 
-By downloading, installing or using NijiLingo you agree to these terms. If you do not agree, do not use it.
+By downloading, installing or using NijiLingo Style you agree to these terms. If you do not agree, do not use it.
 
-**1. Definitions.** "Software": the NijiLingo release files distributed by the Provider through the Releases of this repository, including updates. "Provider": the party that provides NijiLingo (contact: work@benystudio.net). "Patent": Japanese Patent No. 7873950 and any patent applications and patents, in any country, that share its priority basis or derive from it.
+**1. Definitions.** "Software": the NijiLingo Style release files distributed by the Provider through the Releases of this repository, including updates. "Provider": the party that provides NijiLingo Style (contact: work@benystudio.net). "Patent": Japanese Patent No. 7873950 and any patent applications and patents, in any country, that share its priority basis or derive from it.
 
-**2. What is permitted.** The Provider grants you, free of charge, a non-exclusive, non-transferable, non-sublicensable permission to use the Software, unmodified, for yourself or inside the organisation you belong to, to draft replies. Personal and work use are both allowed. The Software uses the technology of the Patent. Only to the extent needed to use the Software within this scope, you are also permitted to practise the Patent. No other practice of the Patent is permitted.
+**2. What is permitted.** The Provider grants you, free of charge, a non-exclusive, non-transferable, non-sublicensable permission to use the Software, unmodified, for yourself or inside the organisation you belong to, to draft and revise text. Personal and work use are both allowed. The Software uses the technology of the Patent. Only to the extent needed to use the Software within this scope, you are also permitted to practise the Patent. No other practice of the Patent is permitted.
 
 **3. What is not permitted.** None of the following is permitted, expressly or by implication: (1) copying and distributing, selling, lending or making available over a network all or part of the Software, modified or not (linking to this repository or the product page is welcome); (2) offering the Software or its function to third parties as a service, including hosting, SaaS, API, agency or contract work; (3) building all or part of the Software, or its method, into other software, products or services; (4) practising the invention of the Patent other than by using the Software within section 2, including making, using, transferring, lending, exporting, importing or providing over a network any software, product or service that practises the invention, or offering to do so; (5) using what you learn by analysing the Software for any of (1) to (4); (6) removing or altering notices of rights or these terms.
 
@@ -83,8 +83,8 @@ By downloading, installing or using NijiLingo you agree to these terms. If you d
 
 **6. Licensing.** To build the Software or its method into your own product or service, or to license the Patent, write to work@benystudio.net.
 
-**7. Warranty and liability.** The Software is provided free of charge and as is, without warranty of any kind, including for the replies it helps you write; you decide what to send. Except in cases of the Provider's intent or gross negligence, the Provider's liability is limited to ordinary and direct damage you actually suffered.
+**7. Warranty and liability.** The Software is provided free of charge and as is, without warranty of any kind, including for the text it helps you write or revise; you decide what to use. Except in cases of the Provider's intent or gross negligence, the Provider's liability is limited to ordinary and direct damage you actually suffered.
 
-**8. Third-party components.** Bundled components (including kuromojin under the MIT License and its dictionary under the Apache-2.0 License) remain under their own licenses, included in `runtime/node_modules` and `runtime/THIRD_PARTY_NOTICES.txt`. These terms do not narrow the rights those licenses give you.
+**8. Third-party components.** Bundled components (including kuromojin under the MIT License and its dictionary under the Apache-2.0 License) remain under their own licenses, included in `scripts/node_modules` and `scripts/THIRD_PARTY_NOTICES.txt`. These terms do not narrow the rights those licenses give you.
 
 **9. Governing law and court.** These terms are governed by Japanese law. The Tokyo District Court has exclusive jurisdiction at first instance over disputes about these terms.
