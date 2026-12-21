@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NijiLingo Style | A free tool for writing long documents in your own style</title>
+<meta name="description" content="A free tool for writing long documents, such as papers, applications, and work reports, in your own style, without sounding like AI.">
+<link rel="canonical" href="https://kohei25-gif.github.io/nijilingo-style/en/">
+<link rel="alternate" hreflang="ja" href="https://kohei25-gif.github.io/nijilingo-style/">
+<link rel="alternate" hreflang="en" href="https://kohei25-gif.github.io/nijilingo-style/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NijiLingo Style">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://kohei25-gif.github.io/nijilingo-style/en/">
+<meta property="og:title" content="NijiLingo Style">
+<meta property="og:description" content="A free tool for writing long documents, such as papers, applications, and work reports, in your own style, without sounding like AI.">
+<meta property="og:image" content="https://kohei25-gif.github.io/nijilingo-style/en/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A sheet of paper with the same facts written by three people in different orders, marked in two colours for result and reason">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/en-head-ef5ebf74.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'M PLUS 1';src:url('../fonts/en-head-ef5ebf74.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:'IBM Plex Sans';src:url('../fonts/en-w1-71b07900.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Nunito';src:url('../fonts/en-w3-8fc40985.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('../fonts/en-w2-297b7369.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NijiLingo Style", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://kohei25-gif.github.io/nijilingo-style/en/", "description": "A free tool for writing long documents, such as papers, applications, and work reports, in your own style, without sounding like AI.", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+:root{
+  color-scheme:light;
+  --sky:#E9F2F7;--sheet:#FFFFFF;--ink:#202B34;--ink2:#45525E;--line:#B7C7D2;--edge:#718390;--fill:#202B34;--onfill:#FFFFFF;--focus:#0169CD;
+  --c:#0165C5;--r:#9A5A00;--onrole:#FFFFFF;--vc:#007DF3;--vr:#CC6E00;--tc:rgba(0,125,243,.13);--tr:rgba(204,110,0,.15);
+  --shade:rgba(32,43,52,.42);--bar:rgba(233,242,247,.86);--tuck:#202B34;
+  --gut:clamp(20px,5vw,56px);--out:cubic-bezier(.23,1,.32,1);--glide:cubic-bezier(.22,1,.3,1);
+  --head:"M PLUS 1","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif;
+  --body:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI","Yu Gothic",system-ui,sans-serif;
+  --ui:var(--body);
+}
+:root:lang(en){--ui:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --sky:#0E1D28;--sheet:#172B39;--ink:#EAF1F5;--ink2:#B7C5CF;--line:#3A5060;--edge:#8FA3B1;--fill:#EAF1F5;--onfill:#132430;--focus:#91C1FF;
+  --c:#8DBEFF;--r:#FEA845;--onrole:#132430;--vc:#91C1FF;--vr:#FEA845;--tc:rgba(145,193,255,.16);--tr:rgba(254,168,69,.16);
+  --shade:rgba(0,0,0,.7);--bar:rgba(14,29,40,.86);--tuck:#000;
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --sky:#0E1D28;--sheet:#172B39;--ink:#EAF1F5;--ink2:#B7C5CF;--line:#3A5060;--edge:#8FA3B1;--fill:#EAF1F5;--onfill:#132430;--focus:#91C1FF;
+  --c:#8DBEFF;--r:#FEA845;--onrole:#132430;--vc:#91C1FF;--vr:#FEA845;--tc:rgba(145,193,255,.16);--tr:rgba(254,168,69,.16);
+  --shade:rgba(0,0,0,.7);--bar:rgba(14,29,40,.86);--tuck:#000;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:24px;-webkit-tap-highlight-color:transparent}
+body{margin:0;overflow-x:clip;background:var(--sky);color:var(--ink);font:400 1rem/1.95 var(--ui);letter-spacing:.015em;line-break:strict;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+:lang(en) body,body:lang(en){line-height:1.7;letter-spacing:0;overflow-wrap:break-word}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0}
+ol,ul{padding:0;list-style:none}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em}
+code{font:.92em/1.6 ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:0}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+::selection{background:var(--ink);color:var(--sky)}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.nb{display:inline-block}
+.skip{position:fixed;left:12px;top:-80px;z-index:50;padding:12px 18px;border-radius:12px;background:var(--fill);color:var(--onfill);font-weight:700}
+.skip:focus{top:12px}
+.wrap{max-width:74rem;margin-inline:auto;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+.i{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* top bar */
+.top{position:relative;z-index:20}
+.top .wrap{display:flex;align-items:center;gap:8px;padding-top:calc(10px + env(safe-area-inset-top,0px));padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:9px;min-height:44px;font:800 1.25rem/1 var(--head);letter-spacing:-.005em;text-decoration:none}
+.logo svg{width:34px;height:27px}
+.nav{display:none}
+.nav a,.lang{display:inline-flex;align-items:center;min-height:44px;padding-inline:10px;font-size:.9rem;font-weight:600;text-decoration:none;border-radius:10px}
+.lang{margin-inline-start:auto}
+.nav a[aria-current="true"]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.5em}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:10px 28px;border:2px solid var(--fill);border-radius:14px;background:var(--fill);color:var(--onfill);font-weight:700;font-size:1.03rem;line-height:1.3;text-align:center;text-decoration:none;transition:transform .13s var(--out),background-color .15s,border-color .15s}
+.btn:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--ink2);border-color:var(--ink2)}.nav a:hover,.lang:hover{text-decoration:underline}.foot a:hover{text-decoration-thickness:2px}}
+
+h1{font-family:var(--head);font-weight:800;font-size:clamp(1.62rem,1.02rem + 2.5vw,2.3rem);line-height:1.42;letter-spacing:.01em;font-feature-settings:"palt";text-wrap:balance}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) .hero p,:lang(ja) summary,:lang(ja) .need,:lang(ja) .tab{word-break:keep-all}
+p{text-wrap:pretty}
+:lang(en) h1{line-height:1.2;letter-spacing:-.005em}
+h2{font-family:var(--head);font-weight:800;font-size:clamp(1.42rem,2.4vw,2rem);line-height:1.5;letter-spacing:.005em;font-feature-settings:"palt";text-wrap:balance}
+:lang(en) h2{line-height:1.3}
+h3{font-family:var(--head);font-weight:800;font-size:1.16rem;line-height:1.6;font-feature-settings:"palt"}
+.hero{isolation:isolate}
+.hero .wrap{display:grid;gap:34px;padding-top:22px;padding-bottom:56px}
+.lead{margin-top:.9em;color:var(--ink2);font-weight:600;line-height:1.8;font-size:clamp(1rem,.94rem + .32vw,1.16rem);max-width:33em}
+.acts{margin-top:26px}
+.fact{margin-top:12px;font-size:.9rem;line-height:1.7;font-weight:600;color:var(--ink2)}
+
+/* the sheet: the same content, three writers. Two more sheets lie under it, like a pile of samples. */
+.sheet{position:relative;background:var(--sheet);border-radius:6px;padding:clamp(22px,3.4vw,38px)}
+.sheet::before,.sheet::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:6px;background:var(--sheet)}
+.sheet::before{background:color-mix(in srgb,var(--sheet) 95%,var(--tuck));transform:rotate(-1.6deg)}
+.sheet::after{background:color-mix(in srgb,var(--sheet) 90%,var(--tuck));transform:rotate(1.1deg) translateY(3px);box-shadow:0 24px 40px -26px var(--shade)}
+.sheet h2{font-size:clamp(1.14rem,1rem + .55vw,1.4rem);line-height:1.6}
+.sheet .intro{margin-top:8px;color:var(--ink2);font-size:.92rem;line-height:1.8}
+.writers{margin-top:24px;display:grid;gap:24px}
+.who{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.name{font:800 1rem/1.5 var(--head);font-feature-settings:"palt"}
+.order{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;font-weight:700;line-height:1;letter-spacing:.02em}
+.pill{display:inline-block;white-space:nowrap;padding:5px 8px;border-radius:6px;background:var(--c);color:var(--onrole);font-size:.78rem;font-weight:700;line-height:1;letter-spacing:.02em}
+.pill.r{background:var(--r)}
+.one{display:inline-flex}
+.one .pill:first-child{border-radius:6px 0 0 6px}
+.one .pill:last-child{border-radius:0 6px 6px 0}
+.count{margin-inline-start:3px;color:var(--ink2);font-weight:600}
+.text{margin-top:6px;font-size:clamp(1.06rem,1rem + .36vw,1.24rem);line-height:1.95;letter-spacing:.02em;font-feature-settings:"palt" 0}
+:lang(en) .text{line-height:1.85;letter-spacing:0}
+.s{padding:.14em .1em;background:var(--tc);box-shadow:inset 0 -2px 0 var(--vc);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.s.r{background:var(--tr);box-shadow:inset 0 -2px 0 var(--vr)}
+.sent{display:block}
+.w1 .text{font-family:"Zen Kaku Gothic New",var(--body);font-weight:500}
+.w2 .text{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-weight:600}
+.w3 .text{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",var(--body);font-weight:500}
+:lang(en) .w1 .text{font-family:"IBM Plex Sans",system-ui,sans-serif;font-weight:500}
+:lang(en) .w2 .text{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;font-weight:600}
+:lang(en) .w3 .text{font-family:"Nunito",system-ui,sans-serif;font-weight:600}
+.after{margin-top:22px;font-size:.95rem;line-height:1.85}
+
+/* the live example (built by the script from the list above; without the script the list itself shows) */
+.tabs{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:20px;padding:4px;border-radius:12px;background:var(--sky)}
+.tab{position:relative;z-index:1;display:grid;place-items:center;min-height:44px;padding:6px 4px;border:0;border-radius:9px;background:none;color:var(--ink2);font:inherit;text-align:center;cursor:pointer;transition:background-color .2s,color .2s}
+@media (hover:hover) and (pointer:fine){.tab:not([aria-selected="true"]):hover{color:var(--ink)}}
+.tab .name{font-size:.86rem;line-height:1.35}
+.tab[aria-selected="true"]{background:var(--fill);color:var(--onfill)}
+.tab:active .name{transform:scale(.97)}
+.stage{position:relative;margin-top:22px;padding-inline-start:18px}
+.rail i{position:absolute;inset-inline-start:0;width:4px;border-radius:2px;background:var(--ink);transition:top .56s var(--glide),height .56s var(--glide)}
+.part{position:relative}
+.part+.part{margin-top:18px}
+.stage[data-cut="1"] .part+.part{margin-top:2px}
+.part .pill{margin-inline-end:10px;vertical-align:.2em;font-family:var(--ui)}
+.part .text{margin-top:0}
+.ghost{position:absolute;pointer-events:none}
+.meters{display:grid;gap:12px;margin-top:24px}
+.meter{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}
+.what{flex:0 0 9.6em;font-size:.86rem;font-weight:700;line-height:1.5}
+.scale{flex:1 1 172px;display:grid;grid-template-columns:auto minmax(44px,1fr) auto;align-items:center;gap:10px}
+.end{font-size:.8rem;font-weight:700;line-height:1;color:var(--ink2);white-space:nowrap}
+:lang(en) .what{flex-basis:100%}
+.track{position:relative;height:2px;border-radius:1px;background:var(--edge)}
+.knob{position:absolute;top:50%;inset-inline-start:0;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:var(--ink);transition:inset-inline-start .5s var(--glide)}
+.meter[data-pos="1"] .knob{inset-inline-start:calc(100% - 14px)}
+.fitting *{transition:none!important}
+
+/* the rest: heading on the left, what it says on the right */
+.row .wrap{display:grid;gap:20px;padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)}
+.row p{max-width:40em}
+.row p+p{margin-top:14px}
+.steps{counter-reset:s;display:grid;gap:clamp(30px,5vw,50px)}
+.step{counter-increment:s;position:relative;display:grid;gap:18px;padding-inline-start:50px;min-height:40px}
+.step::before{content:counter(s);position:absolute;inset-inline-start:0;top:-.14em;font:800 2rem/1.1 var(--head);font-variant-numeric:tabular-nums}
+.step .say{max-width:36em}
+.step p{margin-top:4px}
+
+/* small pictures: sheets of paper with lines; a blue line is a result, an amber line is a reason */
+.pic{--u:1px;display:flex;align-items:flex-end;gap:calc(var(--u)*12);min-height:calc(var(--u)*96);color:var(--edge)}
+.pg{display:grid;align-content:start;gap:calc(var(--u)*5);width:calc(var(--u)*46);height:calc(var(--u)*60);padding:calc(var(--u)*8) calc(var(--u)*7);border-radius:4px;background:var(--sheet);box-shadow:0 1px 1px rgba(32,43,52,.1),0 9px 14px -10px var(--shade)}
+.pg.big{width:calc(var(--u)*78);height:calc(var(--u)*96);padding:calc(var(--u)*12) calc(var(--u)*10);gap:calc(var(--u)*7)}
+.pg.slip{height:calc(var(--u)*36)}
+.ln{display:block;width:var(--w,100%);height:calc(var(--u)*4);border-radius:calc(var(--u)*2);background:var(--line);transform-origin:0 50%}
+:dir(rtl) .ln{transform-origin:100% 50%}
+.big .ln{height:calc(var(--u)*5)}
+.ln.c{background:var(--vc)}
+.ln.r{background:var(--vr)}
+.stack{display:grid;justify-items:start;gap:8px}
+.pile{position:relative;display:block;width:calc(var(--u)*58);height:calc(var(--u)*70)}
+.pile .pg{position:absolute;left:0;bottom:0}
+.pile .pg:nth-last-child(2){translate:calc(var(--u)*6) calc(var(--u)*-5)}
+.pile .pg:nth-last-child(3){translate:calc(var(--u)*12) calc(var(--u)*-10)}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:700;line-height:1.3;color:var(--ink2);white-space:nowrap}
+.plus{display:inline-grid;place-items:center;min-width:24px;height:18px;padding:0 5px;border-radius:9px;background:var(--fill);color:var(--onfill);font-size:.68rem;line-height:1}
+.col{display:grid;justify-items:start;gap:6px}
+.lr{display:flex;align-items:center;gap:calc(var(--u)*4);height:calc(var(--u)*10)}
+.lr .ln{flex:none}
+.tok{font:700 .62rem/1 var(--body);letter-spacing:0;color:var(--ink);font-variant-numeric:tabular-nums}
+.memo{rotate:-3deg;width:calc(var(--u)*64);height:calc(var(--u)*74);padding:calc(var(--u)*11) calc(var(--u)*9);gap:calc(var(--u)*9)}
+.bl{display:flex;align-items:center;gap:5px}
+.bl::before{content:"";flex:none;width:4px;height:4px;border-radius:50%;background:var(--edge)}
+.arrow{align-self:center;width:20px;height:20px}
+.p1{flex-wrap:wrap;row-gap:14px}
+.p2{align-items:flex-start;gap:calc(var(--u)*16)}
+.p3,.p4{align-items:center}
+.p4 .stack{align-self:flex-end}
+/* each picture plays once when it comes into view; without the script it simply shows its last frame */
+.js .pic .pg,.js .pic .ln,.js .pic .lr,.js .pic .plus{transition:transform .6s var(--glide),opacity .4s linear;transition-delay:calc(var(--d,0) * 70ms + 120ms)}
+.js .p1:not(.in) .pile .pg{opacity:0;transform:translateY(-14px)}
+.js .p2:not(.in) .lr{transform:translateY(calc(var(--m,0)*var(--u)*17))}
+.js .p3:not(.in) .big .ln{transform:scaleX(0)}
+.js .p4:not(.in) .pile .pg:last-child{opacity:0;transform:translateX(-30px)}
+.js .p4:not(.in) .plus{opacity:0;transform:scale(.5)}
+
+/* where the data goes */
+.route{display:grid;justify-items:start;margin-top:28px}
+.node{display:grid;gap:1px;min-width:12.5rem;padding:11px 15px;border-radius:8px;background:var(--sheet);box-shadow:0 1px 1px rgba(32,43,52,.1),0 9px 14px -10px var(--shade)}
+.node b{font-size:.95rem;font-weight:700;line-height:1.55}
+.node span{font-size:.84rem;line-height:1.55;color:var(--ink2)}
+.node.out{background:none;box-shadow:none;outline:2px dashed var(--edge);outline-offset:-2px}
+.wire{display:grid;grid-template-columns:2px auto;align-items:center;gap:4px 14px;margin-inline-start:28px;padding-block:6px}
+.wire .line{position:relative;grid-column:1;grid-row:1/3;width:2px;height:100%;min-height:56px;background:var(--edge);transform-origin:50% 0}
+.wire .line::after{content:"";position:absolute;left:-4px;bottom:-1px;border:5px solid transparent;border-top-color:var(--edge);border-bottom:0}
+.carry{grid-column:2;font-size:.78rem;font-weight:700;line-height:1.4;color:var(--ink2)}
+.stub{position:relative;display:block;width:0;height:30px;margin-inline-start:28px;border-inline-start:2px dashed var(--edge)}
+.stub::after{content:"";position:absolute;left:-9px;bottom:0;width:16px;height:2px;background:var(--edge)}
+.js .route .line{transition:transform .7s var(--glide) .15s}
+.js .route:not(.in) .line{transform:scaleY(0)}
+@media (min-width:760px){
+  .route{grid-template-columns:auto minmax(110px,1fr) auto 46px auto;align-items:center;justify-items:stretch;max-width:47rem}
+  .node{min-width:0}
+  .wire{grid-template-columns:minmax(0,1fr);justify-items:center;gap:6px;margin:0;padding:0 8px}
+  .wire .line{grid-column:1;grid-row:2;width:100%;height:2px;min-height:0;transform-origin:0 50%}
+  .wire .line::after{left:auto;right:-1px;bottom:-4px;border:5px solid transparent;border-left-color:var(--edge);border-right:0}
+  .carry{grid-column:1}
+  .stub{width:auto;height:0;margin:0 0 0 8px;border:0;border-top:2px dashed var(--edge)}
+  .stub::after{left:auto;right:0;bottom:-7px;width:2px;height:16px}
+  .js .route:not(.in) .line{transform:scaleX(0)}
+}
+
+.inst{list-style:decimal;padding-inline-start:1.5em;max-width:40em}
+.inst li{padding-inline-start:.2em}
+.inst li+li{margin-top:6px}
+.row .need{margin-top:16px}
+details{max-width:42em;padding:8px 0;border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:6px 0;font-weight:700;line-height:1.6;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary .i{transition:transform .2s var(--out)}
+details[open] summary .i{transform:rotate(45deg)}
+details p{padding-bottom:10px}
+@supports (interpolate-size:allow-keywords){
+  html{interpolate-size:allow-keywords}
+  details::details-content{block-size:0;overflow:clip;transition:block-size .3s var(--out),content-visibility .3s allow-discrete}
+  details[open]::details-content{block-size:auto}
+}
+.foot .wrap{padding-top:8px;padding-bottom:calc(44px + env(safe-area-inset-bottom,0px))}
+.foot ul{display:flex;flex-wrap:wrap;gap:0 26px;font-size:.95rem}
+.foot li a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:900px){
+  html{scroll-padding-top:88px}
+  .top{position:sticky;top:0;background:var(--bar);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 transparent;transition:box-shadow .2s}
+  .scrolled .top{box-shadow:0 1px 0 var(--line)}
+  .nav{display:flex;gap:2px;margin-inline-start:auto}
+  .lang{margin-inline-start:6px}
+  h1{font-size:clamp(1.9rem,.7rem + 2.2vw,2.45rem)}
+  .hero .wrap{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(32px,4.4vw,60px);align-items:center;padding-top:40px;padding-bottom:88px}
+  .row .wrap{grid-template-columns:minmax(0,15.5rem) minmax(0,1fr);gap:clamp(36px,5vw,68px)}
+  .row h2{position:sticky;top:92px;align-self:start}
+  .step{grid-template-columns:minmax(0,1fr) 322px;gap:34px;align-items:center}
+  .pic{--u:1.2px}
+}
+@media (max-width:480px){.btn{padding-inline:20px}}
+@media (max-width:480px),(min-width:900px) and (max-width:960px){:lang(ja) .btn>span{display:grid;justify-items:start;text-align:start}}
+@media (max-width:350px){:lang(en) .btn>span{display:grid;justify-items:start;text-align:start}}
+@media (max-width:370px){.tab .name{font-size:.78rem}.pic{--u:.84px}.step{padding-inline-start:40px}.step::before{font-size:1.7rem;top:-.04em}.tag{font-size:.68rem}}
+@media (prefers-reduced-motion:reduce){
+  .btn,summary .i,.rail i,.knob,.tab,.top{transition:none}
+  .js .pic .pg,.js .pic .ln,.js .pic .lr,.js .pic .plus,.js .route .line{transition:none}
+  details::details-content{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="./"><svg viewBox="-1 -1 42 38" aria-hidden="true"><g fill="none" stroke-width="3.4" stroke-linecap="round"><path stroke="#E6284B" d="M2.6 24a17.4 17.4 0 0 1 34.8 0"/><path stroke="#02985F" d="M8.6 24a11.4 11.4 0 0 1 22.8 0"/><path stroke="#007DF3" d="M14.6 24a5.4 5.4 0 0 1 10.8 0"/></g><path fill="#E6284B" d="M.9 24h3.4v2.1c0 2.5-1.5 4.5-3.9 5.3.3-1.1.5-2.2.5-3.4z"/></svg>NijiLingo Style</a>
+<nav class="nav" aria-label="On this page"><a href="#how">How to use it</a><a href="#data">Where your data lives</a><a href="#install">How to install</a><a href="#faq">Frequently asked questions</a></nav>
+<a class="lang" href="../" lang="ja" hreflang="ja">日本語</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<div>
+<h1>Have you ever hesitated to submit an application that AI wrote for you?</h1>
+<p class="lead">A free tool for writing long documents, such as papers, applications, and work reports, in your own style, without sounding like AI.</p>
+<p class="acts"><a class="btn" href="https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/><path d="M7 11l5 5l5-5"/><path d="M12 4l0 12"/></svg><span><span class="nb">Download</span> <span class="nb">nijilingo-style.zip</span></span></a></p>
+<p class="fact">You add it as a skill inside the ChatGPT or Claude chat you already use.</p>
+</div>
+<figure class="sheet" id="demo" aria-labelledby="same" data-ui='{"tabs": "Writer", "m1": "What you state first", "m2": "Where you break a sentence", "c": "Result", "r": "Reason", "two": "2 sentences", "one": "1 sentence"}'>
+<h2 id="same">Even with the same facts, people order and split sentences differently</h2>
+<p class="intro">Here is how three different people might report finishing a task early:</p>
+<ol class="writers">
+<li class="w1"><p class="who"><span class="name">Result first</span><span class="order" role="img" aria-label="Result, then Reason, 2 sentences"><span class="pill c">Result</span><span class="pill r">Reason</span><span class="count">2 sentences</span></span></p><p class="text"><span class="sent"><span class="s c">We finished two days early.</span></span><span class="sent"><span class="s r">Writing the steps down first made the difference.</span></span></p></li>
+<li class="w2"><p class="who"><span class="name">Reason first</span><span class="order" role="img" aria-label="Reason, then Result, 2 sentences"><span class="pill r">Reason</span><span class="pill c">Result</span><span class="count">2 sentences</span></span></p><p class="text"><span class="sent"><span class="s r">We wrote the steps down first.</span></span><span class="sent"><span class="s c">Because of that, we finished two days early.</span></span></p></li>
+<li class="w3"><p class="who"><span class="name">One sentence</span><span class="order" role="img" aria-label="Reason, then Result, 1 sentence"><span class="one"><span class="pill r">Reason</span><span class="pill c">Result</span></span><span class="count">1 sentence</span></span></p><p class="text"><span class="sent"><span class="s r">By writing the steps down first,</span> <span class="s c">we were able to finish two days early.</span></span></p></li>
+</ol>
+<p class="after">NijiLingo Style matches these habits (what you state first, and where you break a sentence) based on your own writing.</p>
+</figure>
+</div></section>
+<section class="row" id="how"><div class="wrap"><h2>How to use it</h2><ol class="steps">
+<li class="step"><div class="say"><h3>Share your samples</h3><p>Provide pieces you have already written: papers, applications, reports, or posts for X, Instagram, and LinkedIn, in English or Japanese.</p></div><div class="pic p1" aria-hidden="true"><span class="stack"><span class="pile"><span class="pg " style="--d:0"><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span><span class="pg " style="--d:1"><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span></span><span class="tag">Paper</span></span><span class="stack"><span class="pile"><span class="pg " style="--d:2"><i class="ln c" style="--w:80%"></i><i class="ln r" style="--w:92%"></i><i class="ln r" style="--w:60%"></i><i class="ln " style="--w:72%"></i></span></span><span class="tag">Application</span></span><span class="stack"><span class="pile"><span class="pg " style="--d:3"><i class="ln c" style="--w:70%"></i><i class="ln r" style="--w:88%"></i><i class="ln " style="--w:60%"></i><i class="ln " style="--w:82%"></i></span><span class="pg " style="--d:4"><i class="ln c" style="--w:70%"></i><i class="ln r" style="--w:88%"></i><i class="ln " style="--w:60%"></i><i class="ln " style="--w:82%"></i></span></span><span class="tag">Report</span></span><span class="stack"><span class="pile"><span class="pg slip" style="--d:5"><i class="ln c" style="--w:82%"></i><i class="ln r" style="--w:56%"></i></span><span class="pg slip" style="--d:6"><i class="ln c" style="--w:82%"></i><i class="ln r" style="--w:56%"></i></span><span class="pg slip" style="--d:7"><i class="ln c" style="--w:82%"></i><i class="ln r" style="--w:56%"></i></span></span><span class="tag">Post</span></span></div></li>
+<li class="step"><div class="say"><h3>Edit a draft</h3><p>First, it fixes awkward wording and common AI phrasing. Next, it adjusts the order of ideas and sentence breaks to match your samples of the same document type. You can view every change side by side. If a number, name, or citation number changes during editing, it is reverted automatically.</p></div><div class="pic p2" aria-hidden="true"><span class="col"><span class="tag">Before</span><span class="pg big"><span class="lr"><i class="ln c" style="--w:46%"></i><b class="tok">12.5</b></span><span class="lr"><i class="ln r" style="--w:90%"></i></span><span class="lr"><i class="ln r" style="--w:44%"></i><b class="tok">[3]</b></span><span class="lr"><i class="ln " style="--w:70%"></i></span></span></span><span class="col"><span class="tag">After</span><span class="pg big"><span class="lr" style="--m:1"><i class="ln r" style="--w:90%"></i></span><span class="lr" style="--m:1"><i class="ln r" style="--w:44%"></i><b class="tok">[3]</b></span><span class="lr" style="--m:-2"><i class="ln c" style="--w:46%"></i><b class="tok">12.5</b></span><span class="lr" style="--m:0"><i class="ln " style="--w:70%"></i></span></span></span></div></li>
+<li class="step"><div class="say"><h3>Write from notes</h3><p>Turn rough notes or bullet points into a first draft written in your style.</p></div><div class="pic p3" aria-hidden="true"><span class="pg memo"><span class="bl"><i class="ln " style="--w:70%"></i></span><span class="bl"><i class="ln " style="--w:92%"></i></span><span class="bl"><i class="ln " style="--w:54%"></i></span></span><svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg><span class="pg big"><i class="ln r" style="--w:90%;--d:0"></i><i class="ln r" style="--w:62%;--d:1"></i><i class="ln c" style="--w:80%;--d:2"></i><i class="ln " style="--w:70%;--d:3"></i><i class="ln " style="--w:46%;--d:4"></i></span></div></li>
+<li class="step"><div class="say"><h3>Save what you keep</h3><p>When you tell the chat to accept a finished draft, it is added to your samples.</p></div><div class="pic p4" aria-hidden="true"><span class="pg big"><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:62%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:70%"></i><i class="ln " style="--w:46%"></i></span><svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg><span class="stack"><span class="pile"><span class="pg "><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span><span class="pg "><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span><span class="pg "><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span></span><span class="tag">Paper<b class="plus">+1</b></span></span></div></li>
+</ol></div></section>
+<section class="row" id="data"><div class="wrap"><h2>Where your data lives</h2><div><p>You add NijiLingo Style as a skill inside the ChatGPT or Claude chat you already use. Your own chat AI runs it.</p><p>Your writing samples and measured style values are saved in a “NijiLingo” folder in your Google Drive. Nothing is sent to the creators.</p>
+<div class="route" aria-hidden="true"><span class="node "><b>Your own chat AI</b><span>ChatGPT or Claude</span></span><span class="wire"><span class="carry">Writing samples</span><i class="line"></i><span class="carry">Measured style values</span></span><span class="node "><b>Your Google Drive</b><span>“NijiLingo” folder</span></span><i class="stub"></i><span class="node out"><b>The creators</b><span>Nothing is sent</span></span></div></div></div></section>
+<section class="row" id="install"><div class="wrap"><h2>How to install</h2><div><ol class="inst"><li>Download <code>nijilingo-style.zip</code> using the button below.</li><li>Open the skill upload screen in ChatGPT or Claude and select the file.</li></ol>
+<p class="need"><strong>Requirements</strong>: An environment that can run Node.js 22 or later, and a connected Google Drive.</p>
+<p class="acts"><a class="btn" href="https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/><path d="M7 11l5 5l5-5"/><path d="M12 4l0 12"/></svg><span><span class="nb">Download</span> <span class="nb">nijilingo-style.zip</span></span></a></p></div></div></section>
+<section class="row" id="faq"><div class="wrap"><h2>Frequently asked questions</h2><div>
+<details><summary>Is it really free?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg></summary><p>Yes. There is no fee for the tool.</p></details>
+<details><summary>Will it change my numbers or citations by mistake?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg></summary><p>After editing, it checks the text against your original draft. Any edit that alters a number, a name, or a citation number is reverted.</p></details>
+<details><summary>What kinds of writing does it support?<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></svg></summary><p>Papers, job or school applications, business reports, and posts for X, Instagram, and LinkedIn, in English and Japanese. It matches each draft to samples of the same type.</p></details>
+</div></div></section>
+</main>
+<footer class="foot"><div class="wrap"><ul><li><a href="https://github.com/Kohei25-gif/nijilingo-style">GitHub</a></li><li><a href="https://github.com/Kohei25-gif/nijilingo-style/issues">Feedback and help</a></li><li><a href="https://github.com/Kohei25-gif/nijilingo-style/blob/main/PRIVACY.md">Privacy policy</a></li><li><a href="https://github.com/Kohei25-gif/nijilingo-style/blob/main/LICENSE.md">Terms of use</a></li><li><a href="https://kohei25-gif.github.io/nijilingo-reply/en/">For email replies: NijiLingo</a></li><li><a href="../" lang="ja" hreflang="ja">日本語</a></li></ul></div></footer>
+<script>
+(()=>{
+const d=document,root=d.documentElement;
+root.classList.add('js');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const el=(t,c,h)=>{const e=d.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
+
+function live(sheet){
+  const list=sheet.querySelector('.writers'),ui=JSON.parse(sheet.dataset.ui);
+  const W=[...list.children].map(li=>({
+    name:li.querySelector('.name').innerHTML,
+    say:li.querySelector('.order').getAttribute('aria-label'),
+    cut:li.querySelectorAll('.sent').length,
+    parts:[...li.querySelectorAll('.s')].map(s=>({k:s.classList.contains('r')?'r':'c',html:s.innerHTML}))
+  }));
+  if(W.length<2||W.some(w=>w.parts.length!==2))return;
+  const tabs=el('div','tabs');tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label',ui.tabs);
+  const stage=el('div','stage');stage.id='stage';stage.setAttribute('role','tabpanel');
+  const rail=el('div','rail','<i></i><i></i>');rail.setAttribute('aria-hidden','true');
+  const part={};
+  for(const k of ['c','r'])part[k]=el('div','part','<p class="text"><span class="pill '+k+'">'+ui[k]+'</span><span class="s '+k+'"></span></p>');
+  const say=el('p','vh');
+  stage.append(say,rail,part.c,part.r);
+  const meter=(label,a,b)=>'<div class="meter"><b class="what">'+label+'</b><span class="scale">'+a+'<span class="track"><i class="knob"></i></span>'+b+'</span></div>';
+  const end=t=>'<span class="end">'+t+'</span>';
+  const meters=el('div','meters',
+    meter(ui.m1,'<span class="pill c">'+ui.c+'</span>','<span class="pill r">'+ui.r+'</span>')+meter(ui.m2,end(ui.two),end(ui.one)));
+  meters.setAttribute('aria-hidden','true');
+  const btn=W.map((w,i)=>{
+    const b=el('button','tab');b.append(el('span','name',w.name));
+    b.type='button';b.id='tab'+(i+1);b.setAttribute('role','tab');b.setAttribute('aria-controls','stage');
+    b.addEventListener('click',()=>{stop();show(i,true)});
+    tabs.append(b);return b;
+  });
+  tabs.addEventListener('keydown',e=>{
+    const n=W.length,go={ArrowRight:(cur+1)%n,ArrowLeft:(cur+n-1)%n,Home:0,End:n-1}[e.key];
+    if(go==null)return;
+    e.preventDefault();stop();show(go,true);btn[go].focus();
+  });
+  list.hidden=true;list.after(tabs,stage,meters);
+  let cur=-1,timer=0;
+  function place(){
+    const p=stage.querySelectorAll('.part'),a=p[0],b=p[1],one=stage.dataset.cut==='1',bars=rail.children;
+    bars[0].style.top=a.offsetTop+'px';
+    bars[0].style.height=(one?b.offsetTop+b.offsetHeight-a.offsetTop:a.offsetHeight)+'px';
+    bars[1].style.top=b.offsetTop+'px';
+    bars[1].style.height=b.offsetHeight+'px';
+  }
+  function show(i,move){
+    if(i===cur)return;
+    const w=W[i],go=move&&!calm&&cur>=0&&'animate' in stage,from={},ghosts=[];
+    if(go)for(const k of ['c','r']){
+      const p=part[k],t=p.querySelector('.text'),cs=getComputedStyle(t),g=t.cloneNode(true);
+      from[k]=p.getBoundingClientRect().top;
+      g.classList.add('ghost');g.setAttribute('aria-hidden','true');
+      g.style.cssText='left:'+t.offsetLeft+'px;top:'+t.offsetTop+'px;width:'+t.offsetWidth+'px;font-family:'+cs.fontFamily+';font-weight:'+cs.fontWeight;
+      ghosts.push([p,g]);
+    }
+    cur=i;
+    stage.className='stage w'+(i+1);stage.dataset.cut=w.cut;stage.setAttribute('aria-labelledby','tab'+(i+1));
+    say.textContent=w.say;
+    for(const x of w.parts){part[x.k].querySelector('.s').innerHTML=x.html;stage.append(part[x.k])}
+    btn.forEach((b,j)=>{b.setAttribute('aria-selected',j===i?'true':'false');b.tabIndex=j===i?0:-1});
+    meters.children[0].dataset.pos=w.parts[0].k==='c'?0:1;
+    meters.children[1].dataset.pos=w.cut===1?1:0;
+    place();
+    if(!go)return;
+    for(const [p,g] of ghosts){p.append(g);g.animate([{opacity:1},{opacity:0}],{duration:190,fill:'forwards'}).onfinish=()=>g.remove()}
+    for(const k of ['c','r']){
+      const p=part[k],dy=from[k]-p.getBoundingClientRect().top;
+      if(Math.abs(dy)>.5)p.animate([{transform:'translateY('+dy+'px)'},{transform:'none'}],{duration:560,easing:'cubic-bezier(.22,1,.3,1)'});
+      p.querySelector('.text').animate([{opacity:0},{opacity:0,offset:.3},{opacity:1}],{duration:470});
+    }
+  }
+  function fit(){
+    const keep=cur<0?0:cur;let h=0;
+    sheet.classList.add('fitting');stage.style.minHeight='';
+    for(let i=0;i<W.length;i++){cur=-1;show(i,false);h=Math.max(h,stage.offsetHeight)}
+    cur=-1;show(keep,false);stage.style.minHeight=h+'px';place();
+    requestAnimationFrame(()=>requestAnimationFrame(()=>sheet.classList.remove('fitting')));
+  }
+  const stop=()=>{clearTimeout(timer);timer=-1};
+  function play(){
+    if(calm||timer)return;
+    const order=[1,2,0].filter(i=>i<W.length);let n=0;
+    const next=()=>{if(timer<0||n>=order.length)return;show(order[n++],true);timer=setTimeout(next,2700)};
+    timer=setTimeout(next,1500);
+  }
+  fit();
+  if(d.fonts&&d.fonts.ready)d.fonts.ready.then(fit);
+  let wide=innerWidth,wait=0;
+  addEventListener('resize',()=>{if(innerWidth===wide)return;wide=innerWidth;clearTimeout(wait);wait=setTimeout(fit,150)});
+  for(const t of ['pointerdown','keydown'])sheet.addEventListener(t,stop,{passive:true});
+  d.addEventListener('visibilitychange',()=>{if(d.hidden)stop()});
+  if('IntersectionObserver' in window)new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();play()}},{threshold:.6}).observe(stage);
+  list.remove();
+}
+const demo=d.getElementById('demo');
+try{if(demo)live(demo)}catch(e){demo.querySelectorAll('.tabs,.stage,.meters').forEach(n=>n.remove());const l=demo.querySelector('.writers');if(l)l.hidden=false}
+
+const pics=d.querySelectorAll('.pic,.route');
+if('IntersectionObserver' in window&&!calm){
+  const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{threshold:.6});
+  pics.forEach(p=>seen.observe(p));
+}else pics.forEach(p=>p.classList.add('in'));
+if('IntersectionObserver' in window){
+  const links=new Map([...d.querySelectorAll('.nav a')].map(a=>[a.getAttribute('href').slice(1),a]));
+  const here=new IntersectionObserver(es=>es.forEach(e=>{const a=links.get(e.target.id);if(a)a.setAttribute('aria-current',e.isIntersecting?'true':'false')}),{rootMargin:'-45% 0px -50% 0px'});
+  d.querySelectorAll('main section[id]').forEach(s=>here.observe(s));
+}
+const bar=()=>root.classList.toggle('scrolled',scrollY>8);
+addEventListener('scroll',bar,{passive:true});bar();
+})();
+</script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "48e5c46f35f740ef8d6cd90ca9fe556d", "spa": false}'></script>
+</body>
+</html>
