@@ -20,9 +20,9 @@
 <meta property="og:image:alt" content="同じ内容を3人が違う順番で書いた例が、結論と理由の2色で分けて並んでいる紙">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/ja-head-924e3728.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ja-head-bcbb0bfe.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'M PLUS 1';src:url('fonts/ja-head-924e3728.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:'M PLUS 1';src:url('fonts/ja-head-bcbb0bfe.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
 @font-face{font-family:'Shippori Mincho';src:url('fonts/ja-w2-39d1273b.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
 @font-face{font-family:'Zen Kaku Gothic New';src:url('fonts/ja-w1-0d57df9d.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
 @font-face{font-family:'Zen Maru Gothic';src:url('fonts/ja-w3-2cbd8425.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
@@ -230,6 +230,17 @@ h3{font-family:var(--head);font-weight:800;font-size:1.16rem;line-height:1.6;fon
 .inst li{padding-inline-start:.2em}
 .inst li+li{margin-top:6px}
 .row .need{margin-top:16px}
+.way{font-size:1.06rem}
+.way:not(:first-child){margin-top:38px}
+.way+p{margin-top:6px}
+.cmd{display:grid;gap:14px;max-width:40em;margin-top:16px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--sheet)}
+.cmd .line{font-weight:700;overflow-wrap:anywhere}
+.cmd+p{margin-top:16px}
+.copy{display:none;justify-self:start;align-items:center;gap:8px;min-height:46px;padding:8px 18px;border:2px solid var(--fill);border-radius:12px;background:transparent;color:var(--ink);font:700 .97rem/1.3 var(--ui);cursor:pointer;transition:transform .13s var(--out),background-color .15s}
+.js .copy{display:inline-flex}
+.copy:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.copy:hover{background:var(--sky)}}
+.way+ol.inst{margin-top:10px}
 details{max-width:42em;padding:8px 0;border-top:1px solid var(--line)}
 details:last-of-type{border-bottom:1px solid var(--line)}
 summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px;padding:6px 0;font-weight:700;line-height:1.6;cursor:pointer}
@@ -282,7 +293,7 @@ details p{padding-bottom:10px}
 <h1>AIに書かせた<wbr>書類や課題、<wbr>論文を、<wbr>そのまま<wbr>出せなかったことは<wbr>ありませんか。</h1>
 <p class="lead">論文、<wbr>応募書類、<wbr>会社の書類などの<wbr>長い文章を、<wbr>自分が書いたように、<wbr>AIっぽくなく<wbr>作れる<wbr>無料のツールです。</p>
 <p class="acts"><a class="btn" href="https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/><path d="M7 11l5 5l5-5"/><path d="M12 4l0 12"/></svg><span><span class="nb">nijilingo-style.zip</span> <span class="nb">をダウンロードする</span></span></a></p>
-<p class="fact">ChatGPT や Claude に<wbr>スキルとして入れて、<wbr>会話の中で<wbr>使います。</p>
+<p class="fact">ChatGPT・Claude・Codex などに<wbr>入れて、<wbr>会話の中で<wbr>使います。</p>
 </div>
 <figure class="sheet" id="demo" aria-labelledby="same" data-ui='{"tabs": "書き手", "m1": "どこから話すか", "m2": "どこで文を切るか", "c": "結論", "r": "理由", "two": "2文", "one": "1文"}'>
 <h2 id="same">同じ内容でも、<wbr>書く人によって<wbr>順番と区切り方が<wbr>違います</h2>
@@ -297,12 +308,15 @@ details p{padding-bottom:10px}
 </div></section>
 <section class="row" id="how"><div class="wrap"><h2>使い方</h2><ol class="steps">
 <li class="step"><div class="say"><h3>見本を渡す</h3><p>論文、応募書類、報告書、X・Instagram・LinkedIn の投稿など、これまで自分で書いた文章を見本として渡しておきます。日本語と英語に対応しています。</p></div><div class="pic p1" aria-hidden="true"><span class="stack"><span class="pile"><span class="pg " style="--d:0"><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span><span class="pg " style="--d:1"><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span></span><span class="tag">論文</span></span><span class="stack"><span class="pile"><span class="pg " style="--d:2"><i class="ln c" style="--w:80%"></i><i class="ln r" style="--w:92%"></i><i class="ln r" style="--w:60%"></i><i class="ln " style="--w:72%"></i></span></span><span class="tag">応募書類</span></span><span class="stack"><span class="pile"><span class="pg " style="--d:3"><i class="ln c" style="--w:70%"></i><i class="ln r" style="--w:88%"></i><i class="ln " style="--w:60%"></i><i class="ln " style="--w:82%"></i></span><span class="pg " style="--d:4"><i class="ln c" style="--w:70%"></i><i class="ln r" style="--w:88%"></i><i class="ln " style="--w:60%"></i><i class="ln " style="--w:82%"></i></span></span><span class="tag">報告書</span></span><span class="stack"><span class="pile"><span class="pg slip" style="--d:5"><i class="ln c" style="--w:82%"></i><i class="ln r" style="--w:56%"></i></span><span class="pg slip" style="--d:6"><i class="ln c" style="--w:82%"></i><i class="ln r" style="--w:56%"></i></span><span class="pg slip" style="--d:7"><i class="ln c" style="--w:82%"></i><i class="ln r" style="--w:56%"></i></span></span><span class="tag">投稿</span></span></div></li>
-<li class="step"><div class="say"><h3>あなたの書き方にする</h3><p>メモや要点から書かせることも、AIに書かせた原稿を渡すこともできます。どちらも、読みづらい表現や、AIがよく使う決まった言い回しを書き換えます。そのあと、結論から書くか理由から書くか、どこで文を切るかなどを、同じ種類の見本に合わせます。変えた所は前と後を並べて見られます。数字・名前・文献の番号が変わった所は、自動で元に戻します。</p></div><div class="pic p2" aria-hidden="true"><span class="col"><span class="tag">前</span><span class="pg big"><span class="lr"><i class="ln c" style="--w:46%"></i><b class="tok">12.5</b></span><span class="lr"><i class="ln r" style="--w:90%"></i></span><span class="lr"><i class="ln r" style="--w:44%"></i><b class="tok">[3]</b></span><span class="lr"><i class="ln " style="--w:70%"></i></span></span></span><span class="col"><span class="tag">後</span><span class="pg big"><span class="lr" style="--m:1"><i class="ln r" style="--w:90%"></i></span><span class="lr" style="--m:1"><i class="ln r" style="--w:44%"></i><b class="tok">[3]</b></span><span class="lr" style="--m:-2"><i class="ln c" style="--w:46%"></i><b class="tok">12.5</b></span><span class="lr" style="--m:0"><i class="ln " style="--w:70%"></i></span></span></span></div></li>
+<li class="step"><div class="say"><h3>あなたの書き方にする</h3><p>メモや要点から書かせることも、AIに書かせた原稿を渡すこともできます。どちらも、読みづらい表現や、AIがよく使う決まった言い回しを書き換えます。そのあと、結論から書くか理由から書くか、どこで文を切るかなどを、同じ種類の見本に合わせます。変えた所は前と後を並べて見られます。数字・名前・文献の番号が変わった所は、自動で元に戻します。結果のあとに「もっと自分の書き方に寄せる」「もう少し元の原稿に近づける」と送ると、どちらかへ一段ずつ動かせます。</p></div><div class="pic p2" aria-hidden="true"><span class="col"><span class="tag">前</span><span class="pg big"><span class="lr"><i class="ln c" style="--w:46%"></i><b class="tok">12.5</b></span><span class="lr"><i class="ln r" style="--w:90%"></i></span><span class="lr"><i class="ln r" style="--w:44%"></i><b class="tok">[3]</b></span><span class="lr"><i class="ln " style="--w:70%"></i></span></span></span><span class="col"><span class="tag">後</span><span class="pg big"><span class="lr" style="--m:1"><i class="ln r" style="--w:90%"></i></span><span class="lr" style="--m:1"><i class="ln r" style="--w:44%"></i><b class="tok">[3]</b></span><span class="lr" style="--m:-2"><i class="ln c" style="--w:46%"></i><b class="tok">12.5</b></span><span class="lr" style="--m:0"><i class="ln " style="--w:70%"></i></span></span></span></div></li>
 <li class="step"><div class="say"><h3>原稿を見本に加える</h3><p>できあがった原稿を「採用する」と伝えると、その原稿も新しい見本に加わります。</p></div><div class="pic p4" aria-hidden="true"><span class="pg big"><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:62%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:70%"></i><i class="ln " style="--w:46%"></i></span><svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l14 0"/><path d="M13 18l6 -6"/><path d="M13 6l6 6"/></svg><span class="stack"><span class="pile"><span class="pg "><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span><span class="pg "><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span><span class="pg "><i class="ln r" style="--w:90%"></i><i class="ln r" style="--w:70%"></i><i class="ln c" style="--w:80%"></i><i class="ln " style="--w:55%"></i></span></span><span class="tag">論文<b class="plus">+1</b></span></span></div></li>
 </ol></div></section>
 <section class="row" id="data"><div class="wrap"><h2>データの<wbr>置き場所</h2><div><p>ふだん使っている ChatGPT や Claude にスキルとして入れて、会話の中で使います。動かすのはあなたのチャットの AI です。</p><p>渡した見本の文章と、書き方を数えた値は、あなたの Google ドライブの「NijiLingo」フォルダに保存されます。作った側には届きません。</p>
 <div class="route" aria-hidden="true"><span class="node "><b>あなたのチャットの AI</b><span>ChatGPT や Claude</span></span><span class="wire"><span class="carry">見本の文章</span><i class="line"></i><span class="carry">書き方を数えた値</span></span><span class="node "><b>あなたの Google ドライブ</b><span>「NijiLingo」フォルダ</span></span><i class="stub"></i><span class="node out"><b>作った側</b><span>届きません</span></span></div></div></div></section>
-<section class="row" id="install"><div class="wrap"><h2>入れ方</h2><div><ol class="inst"><li>下のボタンから <code>nijilingo-style.zip</code> をダウンロードします。</li><li>お使いの ChatGPT または Claude の「スキル追加」画面を開き、ダウンロードしたファイルを選びます。</li></ol>
+<section class="row" id="install"><div class="wrap"><h2>入れ方</h2><div><h3 class="way">AI に入れてもらう</h3><p>Codex や Claude Code など、ファイルを扱える AI のチャットに、この 1 文を貼って送ります。</p>
+<div class="cmd"><p class="line" id="cmd">NijiLingo Style を入れて。https://github.com/Kohei25-gif/nijilingo-style 入れ終わったら、入れたことと使い方を教えて。</p><button type="button" class="copy" data-copy="cmd" data-done="コピーしました" data-fail="文を選びました。コピーしてください"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667z"/><path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1"/></svg><span aria-live="polite">この文をコピーする</span></button></div>
+<p>入れ終わると、AI が「NijiLingo Style を入れました。」と知らせて、使い方を案内します。</p>
+<h3 class="way">ChatGPT・Claude の画面から入れる</h3><ol class="inst"><li>下のボタンから <code>nijilingo-style.zip</code> をダウンロードします。</li><li>ChatGPT または Claude の「スキル追加」画面を開き、ダウンロードしたファイルを選びます。</li><li>会話に「NijiLingo Style はじめる」と送ると、使い方の案内が出ます。</li></ol>
 <p class="need"><strong>必要なもの</strong>：Node.js 22 以上を<wbr>動かせる<wbr>作業場所、<wbr>Google ドライブの<wbr>接続</p>
 <p class="acts"><a class="btn" href="https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/><path d="M7 11l5 5l5-5"/><path d="M12 4l0 12"/></svg><span><span class="nb">nijilingo-style.zip</span> <span class="nb">をダウンロードする</span></span></a></p></div></div></section>
 <section class="row" id="faq"><div class="wrap"><h2>よくある質問</h2><div>
@@ -422,6 +436,14 @@ if('IntersectionObserver' in window){
   const here=new IntersectionObserver(es=>es.forEach(e=>{const a=links.get(e.target.id);if(a)a.setAttribute('aria-current',e.isIntersecting?'true':'false')}),{rootMargin:'-45% 0px -50% 0px'});
   d.querySelectorAll('main section[id]').forEach(s=>here.observe(s));
 }
+  d.querySelectorAll('[data-copy]').forEach(b=>{
+   const label=b.querySelector('span'),text=d.getElementById(b.dataset.copy),first=label.textContent;let t;
+   b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(text.textContent.trim());label.textContent=b.dataset.done}
+    catch{const r=d.createRange();r.selectNodeContents(text);const s=getSelection();s.removeAllRanges();s.addRange(r);label.textContent=b.dataset.fail}
+    clearTimeout(t);t=setTimeout(()=>label.textContent=first,2600);
+   });
+  });
 const bar=()=>root.classList.toggle('scrolled',scrollY>8);
 addEventListener('scroll',bar,{passive:true});bar();
 })();

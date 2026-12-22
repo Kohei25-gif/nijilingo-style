@@ -6,7 +6,7 @@
 
 [nijilingo-style.zip をダウンロードする](https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip)
 
-ChatGPT や Claude にスキルとして入れて、会話の中で使います。
+ChatGPT・Claude・Codex などに入れて、会話の中で使います。
 
 ## 同じ内容でも、書く人によって順番と区切り方が違います
 
@@ -36,7 +36,7 @@ NijiLingo Style はこうした「どこから話すか」「どこで文を切�
 
 ### あなたの書き方にする
 
-メモや要点から書かせることも、AIに書かせた原稿を渡すこともできます。どちらも、読みづらい表現や、AIがよく使う決まった言い回しを書き換えます。そのあと、結論から書くか理由から書くか、どこで文を切るかなどを、同じ種類の見本に合わせます。変えた所は前と後を並べて見られます。数字・名前・文献の番号が変わった所は、自動で元に戻します。
+メモや要点から書かせることも、AIに書かせた原稿を渡すこともできます。どちらも、読みづらい表現や、AIがよく使う決まった言い回しを書き換えます。そのあと、結論から書くか理由から書くか、どこで文を切るかなどを、同じ種類の見本に合わせます。変えた所は前と後を並べて見られます。数字・名前・文献の番号が変わった所は、自動で元に戻します。結果のあとに「もっと自分の書き方に寄せる」「もう少し元の原稿に近づける」と送ると、どちらかへ一段ずつ動かせます。
 
 ### 原稿を見本に加える
 
@@ -50,13 +50,36 @@ NijiLingo Style はこうした「どこから話すか」「どこで文を切�
 
 ## 入れ方
 
-1. 下のボタンから `nijilingo-style.zip` をダウンロードします。
+### AI に入れてもらう
 
-2. お使いの ChatGPT または Claude の「スキル追加」画面を開き、ダウンロードしたファイルを選びます。
+Codex や Claude Code など、ファイルを扱える AI のチャットに、この 1 文を貼って送ります。
+
+```
+NijiLingo Style を入れて。https://github.com/Kohei25-gif/nijilingo-style 入れ終わったら、入れたことと使い方を教えて。
+```
+
+入れ終わると、AI が「NijiLingo Style を入れました。」と知らせて、使い方を案内します。
+
+### ChatGPT・Claude の画面から入れる
+
+1. 下のリンクから `nijilingo-style.zip` をダウンロードします。
+2. ChatGPT または Claude の「スキル追加」画面を開き、ダウンロードしたファイルを選びます。
+3. 会話に「NijiLingo Style はじめる」と送ると、使い方の案内が出ます。
 
 **必要なもの**：Node.js 22 以上を動かせる作業場所、Google ドライブの接続
 
 [nijilingo-style.zip をダウンロードする](https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip)
+
+## AI が入れるとき
+
+渡された `nijilingo-style.zip` または[最新版の配布ファイル](https://github.com/Kohei25-gif/nijilingo-style/releases/latest)を使います。ダウンロードしたら同じ版の `.sha256` と照合します。作業場所では Node.js 22 以上を使います。
+
+- **Codex**　ZIP 内の `nijilingo-style/` を `~/.agents/skills/` に置きます。すでに `$CODEX_HOME/skills/`（標準は `~/.codex/skills/`）にある場合はそちらを使い、二重に入れません。
+- **Claude Code**　同じフォルダを `~/.claude/skills/` に置きます。見つからないときは `/reload-skills` を使います。
+- **ChatGPT・Claude の設定画面**　スキル追加で `nijilingo-style.zip` を選んで有効にします。利用者の操作が必要なら、この手順と上の開始方法を伝えます。
+- **Dot などのプラグイン対応環境**　[プラグイン用 ZIP](https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style-plugin.zip) を使います。プラグインの設定開始と最初の頼み方は同梱の `skills/nijilingo-style/SKILL.md` に従います。
+
+**入れ終わったら、SKILL.md の「入れたとき」の文をそのまま言う。** スキルを確認できたときだけ完了を伝えます。入れられなかったときは止まった所と次の操作を伝えます。
 
 ## よくある質問
 
@@ -80,7 +103,7 @@ A free tool for writing long documents, such as papers, applications, and work r
 
 [Download nijilingo-style.zip](https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip)
 
-You add it as a skill inside the ChatGPT or Claude chat you already use.
+Add it to ChatGPT, Claude or Codex and use it right in your chat.
 
 ## Even with the same facts, people order and split sentences differently
 
@@ -110,7 +133,7 @@ Provide pieces you have already written: papers, applications, reports, or posts
 
 ### Get it in your style
 
-Start from rough notes, or hand over a draft that AI wrote for you. Either way, it first rewrites awkward wording and common AI phrasing. Next, it adjusts the order of ideas and sentence breaks to match your samples of the same document type. You can view every change side by side. If a number, name, or citation number changes, it is reverted automatically.
+Start from rough notes, or hand over a draft that AI wrote for you. Either way, it first rewrites awkward wording and common AI phrasing. Next, it adjusts the order of ideas and sentence breaks to match your samples of the same document type. You can view every change side by side. If a number, name, or citation number changes, it is reverted automatically. After a result, send “Make it sound more like me” or “Bring it closer to my original draft” to move it one step either way.
 
 ### Save what you keep
 
@@ -124,13 +147,36 @@ Your writing samples and measured style values are saved in a “NijiLingo” fo
 
 ## How to install
 
-1. Download `nijilingo-style.zip` using the button below.
+### Ask your AI to install it
 
+In a chat with an AI that can handle files, such as Codex or Claude Code, paste and send this message.
+
+```
+Install NijiLingo Style from https://github.com/Kohei25-gif/nijilingo-style. When you’re done, tell me it’s installed and how to use it.
+```
+
+When it’s done, the AI says “I’ve installed NijiLingo Style.” and explains how to use it.
+
+### Install it from the ChatGPT or Claude settings
+
+1. Download `nijilingo-style.zip` using the link below.
 2. Open the skill upload screen in ChatGPT or Claude and select the file.
+3. Send “Start NijiLingo Style” in a chat to see how to use it.
 
 **Requirements**: An environment that can run Node.js 22 or later, and a connected Google Drive.
 
 [Download nijilingo-style.zip](https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip)
+
+## When an AI installs the skill
+
+Use the supplied ZIP or [the latest release](https://github.com/Kohei25-gif/nijilingo-style/releases/latest). Check downloads against the matching `.sha256` file. Use Node.js 22 or later.
+
+- **Codex** — Place the `nijilingo-style/` folder in `~/.agents/skills/`. If already installed in `$CODEX_HOME/skills/` (normally `~/.codex/skills/`), use that location to avoid a duplicate.
+- **Claude Code** — Place the folder in `~/.claude/skills/`. Use `/reload-skills` if needed.
+- **ChatGPT and Claude settings** — Upload and enable `nijilingo-style.zip` under Skills. If the user must do this, explain that step and how to start.
+- **Plugin hosts such as Dot** — Use `nijilingo-style-plugin.zip`. Setup points to `skills/nijilingo-style/SKILL.md`.
+
+Once installation is confirmed, quote the English message under “入れたとき” in SKILL.md exactly. If installation failed, explain what happened and what to do next.
 
 ## Frequently asked questions
 
