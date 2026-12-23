@@ -93,7 +93,9 @@ zip は要りません。次の文を貼って送るだけです。Node.js 22 �
 
 ## データの置き場所
 
-書き換えるのは、あなたがふだん使っている AI です。渡した見本の文章と、書き方を数えた値は、あなたの Google ドライブの「NijiLingo」フォルダに保存されます。ドライブをつながないときは、使っているチャットの中だけに置きます。Codex と Claude Code では、お使いのパソコンの中に置きます。どの場合も、NijiLingo の運営には届きません。
+書き換えるのは、あなたがふだん使っている AI です。渡した見本の文章と、書き方を数えた値は、あなたの Google ドライブの「NijiLingo」フォルダに保存されます。ドライブをつながないときは、使っているチャットの中だけに置きます。Codex と Claude Code では、お使いのパソコンの中に置きます。見本の文章や、書き方を数えた値は運営に届きません。
+
+原稿の下に出る評価は任意です。「同意して評価を送る」を押したときだけ、評価と理由、文章の種類、版番号が運営に届きます。本文や名前は届きません。
 
 ## よくある質問
 
@@ -235,7 +237,9 @@ Say this in the chat
 
 ## Where your data lives
 
-The AI you already use does the rewriting. Your writing samples and measured style values are saved in a “NijiLingo” folder in your own Google Drive. Without Drive, they stay in the chat you’re using. In Codex and Claude Code, they stay on your computer. In every case, nothing is sent to the makers of NijiLingo.
+The AI you already use does the rewriting. Your writing samples and measured style values are saved in a “NijiLingo” folder in your own Google Drive. Without Drive, they stay in the chat you’re using. In Codex and Claude Code, they stay on your computer. Your writing samples and style measurements stay with you.
+
+Rating a draft is optional. Only when you press “Send my feedback” do we receive your rating, reasons, document type and version number. Your draft and name never reach us.
 
 ## Frequently asked questions
 

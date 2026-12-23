@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+:root {
+  --sky: #e9f2f7;
+  --paper: #fff;
+  --ink: #202b34;
+  --secondary: #45525e;
+  --line: #718390;
+  --blue: #0165c5;
+  color: var(--ink);
+  background: var(--sky);
+  font: 100%/1.7 "Hiragino Sans", "Yu Gothic UI", system-ui, sans-serif;
+}
+:root:lang(en) { font-family: system-ui, sans-serif; line-height: 1.55; }
+body {
+  margin: 0;
+  padding: clamp(0px, calc((100vw - 34rem) / 2), 3rem) 0;
+}
+main {
+  max-inline-size: 34rem;
+  margin-inline: auto;
+  padding: 1.75rem clamp(1.25rem, 6vw, 2.75rem) 2.25rem;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.brand { display: flex; align-items: center; gap: .5rem; font-weight: 700; font-size: 1.125rem; }
+h1 { font-size: clamp(1.375rem, 5.9vw, 1.75rem); line-height: 1.4; margin: 1.8rem 0 .25rem; text-wrap: balance; }
+p { margin: 0; color: var(--secondary); font-size: .9375rem; word-break: auto-phrase; }
+fieldset { border: 0; padding: 0; margin: 1.5rem 0; min-inline-size: 0; }
+legend { padding: 0; font-weight: 700; margin-block-end: .5rem; }
+small { display: inline-block; margin-inline-start: .25rem; font-size: .875rem; font-weight: 400; color: var(--secondary); }
+label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  min-height: 2.875rem;
+  gap: .6rem;
+  line-height: 1.5;
+  padding: .5rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+}
+input {
+  margin: 0;
+  flex: none;
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  accent-color: var(--blue);
+}
+label:has(:checked) { color: var(--blue); background: var(--sky); border-color: var(--blue); }
+label:has(:focus-visible), button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+#ratings label { min-height: 3.25rem; font-weight: 600; }
+#ratings label + label { margin-block-start: .625rem; }
+#options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: .375rem .5rem; }
+#options label { font-size: .9375rem; border: 0; padding-inline: .375rem; }
+#privacy { white-space: pre-line; }
+#options input { inline-size: 1rem; block-size: 1rem; }
+button {
+  width: 100%;
+  border: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font: inherit;
+  font-weight: 700;
+  min-height: 3.375rem;
+  border-radius: .5rem;
+  margin-block-start: 1rem;
+  padding: .75rem;
+  cursor: pointer;
+}
+button:disabled { cursor: wait; }
+@media (hover:hover) {
+  label:hover { border-color: var(--blue); }
+  button:enabled:hover { background: var(--blue); }
+}
+@media (max-width: 34rem) {
+  :root { background: var(--paper); }
+  main { padding-block: 1.125rem max(1.5rem, env(safe-area-inset-bottom)); }
+  h1, fieldset { margin-block-start: 1.25rem; }
+}
