@@ -4,7 +4,7 @@
 
 ## 原稿の評価（任意）
 
-原稿の下に出る評価は任意です。評価の画面で「同意して評価を送る」を押したときだけ、選んだ評価と理由、文章の種類、版番号、送った時刻が Google フォームを通じて運営に届きます。本文、名前、メールアドレスは届きません。リンクを開いただけでは評価は送られません。届いた評価は NijiLingo Style をよくするために使います。
+使う文章が決まったあとに、任意で評価をお願いしています。評価の画面で「同意して評価を送る」を押したときだけ、選んだ評価と理由、文章の種類、版番号、送った時刻が Google フォームを通じて運営に届きます。本文、名前、メールアドレスは届きません。リンクを開いただけでは評価は送られません。届いた評価は NijiLingo Style をよくするために使います。
 
 ## 案内ページ
 
@@ -16,7 +16,7 @@ For each document or post you register as a sample, whether pasted, attached or 
 
 ## Optional draft feedback
 
-Rating a draft is optional. Only when you press “Send my feedback” do we receive your rating, the reasons you picked, the document type, the version number and the time you sent it, through Google Forms. Your draft, name and email address never reach us. Opening a link does not send a rating. We use the ratings to improve NijiLingo Style.
+After you choose a final draft, you can choose whether to rate it. Only when you press “Send my feedback” do we receive your rating, the reasons you picked, the document type, the version number and the time you sent it, through Google Forms. Your draft, name and email address never reach us. Opening a link does not send a rating. We use the ratings to improve NijiLingo Style.
 
 ## Guide page
 

@@ -30,7 +30,7 @@ NijiLingo Style はこうした「どこから話すか」「どこで文を切�
 
 ## 入れ方
 
-パソコンで ChatGPT か Claude を開いて始めるのが簡単です。
+パソコンで ChatGPT か Claude を開いて始めるのが簡単です。前の版をお使いの方も、新しい zip をダウンロードしてください。
 
 1. zip をダウンロードします。1 つのファイルなので、開かずにそのまま使います。 [nijilingo-style.zip をダウンロードする](https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip)
 
@@ -44,7 +44,7 @@ Claude は無料プランでも使えます。ChatGPT の無料プランは、1 
 
 ### Codex・Claude Code を使っている人
 
-zip は要りません。次の文を貼って送るだけです。Node.js 22 以上が必要です。
+初めて入れるときも更新するときも、次の文を貼って送るだけです。zip は要りません。Node.js 22 以上が必要です。
 
 > NijiLingo Style を入れて。https://github.com/Kohei25-gif/nijilingo-style 入れ終わったら、出てきた案内をそのまま見せて。
 
@@ -68,14 +68,14 @@ zip は要りません。次の文を貼って送るだけです。Node.js 22 �
 
 - AI がよく使う言い回しを、ふつうの言い方に変えます。
 - 話す順番や文の区切り方を、あなたの見本に合わせます。
-- 変えた所は、前と後を並べて見られます。
+- 本文の下に、どこをどう変えたか一言添えます。
 - 数字、名前、文献の番号はそのまま残します。
 
 原稿がないときは、要点を貼って「この要点から報告書を書いて」と頼めます。
 
 応募書類なら、求人の文を貼って「この求人に出す応募書類を書いて」だけでも書けます。前に渡した応募書類から、その求人につながる経歴を選んで使います。足りないことは、書く前に聞きます。
 
-もう少し動かしたいときは「もっと自分の書き方に寄せる」「もう少し元の原稿に近づける」と送ります。
+本文の下で「もっと自分の書き方に寄せる」「もう少し元の原稿に近づける」「採用する」を選べます。ボタンがないときは、そのまま言葉で伝えてください。
 
 ### 気に入ったら採用する
 
@@ -95,7 +95,7 @@ zip は要りません。次の文を貼って送るだけです。Node.js 22 �
 
 書き換えるのは、あなたがふだん使っている AI です。渡した見本の文章と、書き方を数えた値は、あなたの Google ドライブの「NijiLingo」フォルダに保存されます。ドライブをつながないときは、使っているチャットの中だけに置きます。Codex と Claude Code では、お使いのパソコンの中に置きます。見本の文章や、書き方を数えた値は運営に届きません。
 
-原稿の下に出る評価は任意です。「同意して評価を送る」を押したときだけ、評価と理由、文章の種類、版番号が運営に届きます。本文や名前は届きません。
+使う文章を決めたあとに「この文章はどうでしたか？」と聞きます。回答は任意です。「同意して評価を送る」を押したときだけ、評価と理由、文章の種類、版番号が運営に届きます。本文や名前は届きません。
 
 ## よくある質問
 
@@ -174,7 +174,7 @@ NijiLingo Style matches these habits (what you state first, and where you break 
 
 ## How to install
 
-The easiest way to start is on a computer, with ChatGPT or Claude open.
+The easiest way to start is on a computer, with ChatGPT or Claude open. If you’ve used an earlier version, download the new zip first.
 
 1. Download the zip. It’s a single file; leave it unopened. [Download nijilingo-style.zip](https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style.zip)
 
@@ -188,7 +188,7 @@ Claude works on the Free plan too. ChatGPT’s Free plan limits how many files y
 
 ### If you use Codex or Claude Code
 
-You don’t need the zip. Just paste and send this message. It requires Node.js 22 or later.
+To install or update, paste and send this message. You don’t need the zip. It requires Node.js 22 or later.
 
 > Install NijiLingo Style from https://github.com/Kohei25-gif/nijilingo-style. When you’re done, show me the welcome message exactly as written.
 
@@ -212,14 +212,14 @@ Say this in the chat
 
 - Common AI phrasing becomes plain wording.
 - The order of ideas and sentence breaks follow your samples.
-- You see every change, before and after.
+- A short note below the draft explains what changed.
 - Numbers, names and citation numbers stay as they are.
 
 No draft yet? Paste notes and say “Use these notes to write my report.”
 
 For an application, pasting the job ad and saying “Write my application for this job” is enough: it picks the relevant experience from the applications you shared earlier, and asks you for anything missing before it writes.
 
-To move a result further, send “Make it sound more like me” or “Bring it closer to my original draft.”
+Below the draft, choose “Make it sound more like me,” “Bring it closer to my original draft,” or “Accept this draft.” If you don’t see buttons, type your choice.
 
 ### Accept what you like
 
@@ -239,7 +239,7 @@ Say this in the chat
 
 The AI you already use does the rewriting. Your writing samples and measured style values are saved in a “NijiLingo” folder in your own Google Drive. Without Drive, they stay in the chat you’re using. In Codex and Claude Code, they stay on your computer. Your writing samples and style measurements stay with you.
 
-Rating a draft is optional. Only when you press “Send my feedback” do we receive your rating, reasons, document type and version number. Your draft and name never reach us.
+Once you’ve chosen a final draft, you’ll see “How was this draft?” You can skip this question. Only when you press “Send my feedback” do we receive your rating, reasons, document type and version number. Your draft and name never reach us.
 
 ## Frequently asked questions
 
