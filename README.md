@@ -44,11 +44,15 @@ Claude は無料プランでも使えます。ChatGPT の無料プランは、1 
 
 ### Codex・Claude Code を使っている人
 
-初めて入れるときも更新するときも、次の文を貼って送るだけです。zip は要りません。Node.js 22 以上が必要です。
+次の文を Codex か Claude Code に送ると、上と同じ zip からスキルを入れ、そのアプリにローカル MCP サーバーを登録します。Node.js 22 以上と各アプリの CLI が必要です。
 
-> NijiLingo Style を入れて。https://github.com/Kohei25-gif/nijilingo-style 入れ終わったら、出てきた案内をそのまま見せて。
+> NijiLingo Style を入れて、このアプリにローカル MCP サーバーも登録して。手順は https://github.com/Kohei25-gif/nijilingo-style 入れ終わったら、出てきた案内をそのまま見せて。
+
+設定後は新しいチャットを開き、「NijiLingo Style でこの文章を書き換えて」と頼んでください。 [MCP の設定と確認方法](https://github.com/Kohei25-gif/nijilingo-style/blob/main/MCP.md)
 
 ## 使い方
+
+仕上がりを重視するなら、見本を渡す前に**エフォート（AI が考える量）を「高」に**するのがおすすめです。ChatGPT や Codex では **GPT-6.2 Sol** か、より高性能なモデルを選んでください。GPT-6.2 Sol 以下のモデルでも使用はできます。
 
 ### 自分で書いた文章を渡す
 
@@ -95,7 +99,7 @@ Claude は無料プランでも使えます。ChatGPT の無料プランは、1 
 
 ## データの置き場所
 
-書き換えるのは、あなたがふだん使っている AI です。見本の文章と名義、書き方を数えた値は、あなたの Google ドライブの「NijiLingo」フォルダに保存されます。ドライブをつながないときは、使っているチャットの中だけに置きます。Codex と Claude Code では、お使いのパソコンの中に置きます。見本の文章や、書き方を数えた値は運営に届きません。
+書き換えるのは、あなたがふだん使っている AI です。見本の文章と名義、書き方を数えた値は、あなたの Google ドライブの「NijiLingo」フォルダに保存されます。ドライブをつながないときは、使っているチャットの中だけに置きます。Codex と Claude Code は同じパソコンにある見本を共有します。ローカル MCP サーバーは、選んだ例文と名義、書き方を数えた値を、お使いの AI に渡します。見本の文章や、書き方を数えた値は運営に届きません。
 
 使う文章を決めたあとに「この文章はどうでしたか？」と聞きます。回答は任意です。「同意して評価を送る」を押したときだけ、評価と理由、文章の種類、版番号が運営に届きます。本文や名前は届きません。
 
@@ -131,20 +135,19 @@ Claude は無料プランでも使えます。ChatGPT の無料プランは、1 
 
 ChatGPT・Claude の会話に添付されたら、SKILL.md の「入れたとき」に従います。
 
-Codex・Claude Code では、導入済みでも毎回、次の手順を使います。Node.js 22 以上が必要です。
+Codex・Claude Code では、導入と更新に次の手順を使います。Node.js 22 以上が必要です。ローカル MCP の登録を頼まれたときは、そのアプリの CLI を使い、同じ見本を利用できるようにします。スキルのみの依頼では下の `--mcp` を外します。
 
 1. [最新版の配布ファイル](https://github.com/Kohei25-gif/nijilingo-style/releases/latest)から `nijilingo-style.zip` と `nijilingo-style.zip.sha256` を取得します。手元の ZIP を指定された場合は、その ZIP と同じ場所の照合用ファイルを使います。
 2. ZIP の SHA-256 が一致したら、一時フォルダに展開します。一致しなければ実行を止め、同じ版の 2 ファイルを取得するよう伝えます。
 3. 展開先で次のコマンドを 1 回実行します。Claude Code は `codex` を `claude-code` に、英語の会話では `ja` を `en` に替えます。
 
    ```sh
-   node nijilingo-style/scripts/install.mjs --to codex --lang ja
+   node nijilingo-style/scripts/install.mjs --to codex --lang ja --mcp
    ```
 
 4. **出力だけを、改行を含めてそのまま返します。** 成功時はプログラムが SKILL.md の「入れたとき」から読み出した案内、失敗時は止まった所と次の操作です。前置きや作業報告は添えません。
 
 - **ChatGPT・Claude の設定画面**　スキル追加で `nijilingo-style.zip` を選んで有効にします。利用者の操作が必要なら、この手順と上の開始方法を伝えます。
-- **Dot などのプラグイン対応環境**　[プラグイン用 ZIP](https://github.com/Kohei25-gif/nijilingo-style/releases/latest/download/nijilingo-style-plugin.zip) を使います。プラグインの設定開始と最初の頼み方は同梱の `skills/nijilingo-style/SKILL.md` に従います。
 
 ---
 
@@ -192,11 +195,15 @@ Claude works on the Free plan too. ChatGPT’s Free plan limits how many files y
 
 ### If you use Codex or Claude Code
 
-To install or update, paste and send this message. You don’t need the zip. It requires Node.js 22 or later.
+Paste this message into Codex or Claude Code. It downloads the same zip, installs the skill and registers the local MCP server in that app. You’ll need Node.js 22 or later and the app’s command-line tool.
 
-> Install NijiLingo Style from https://github.com/Kohei25-gif/nijilingo-style. When you’re done, show me the welcome message exactly as written.
+> Install NijiLingo Style and register its local MCP server for this app. Follow the README at https://github.com/Kohei25-gif/nijilingo-style. When you’re done, show me the welcome message exactly as written.
+
+Open a new chat after setup and ask “Use NijiLingo Style to rewrite this paragraph.” [MCP setup and troubleshooting](https://github.com/Kohei25-gif/nijilingo-style/blob/main/MCP.md#english)
 
 ## How to use it
+
+For a closer match to your writing style, we recommend setting **reasoning effort to High** before sharing your samples. In ChatGPT or Codex, choose **GPT-6.2 Sol** or a more capable model. NijiLingo Style also works with GPT-6.2 Sol and less powerful models.
 
 ### Share your own writing
 
@@ -243,7 +250,7 @@ Say this in the chat
 
 ## Where your data lives
 
-The AI you already use does the rewriting. Your samples, their author labels and measured style values are saved in a “NijiLingo” folder in your own Google Drive. Without Drive, they stay in the chat you’re using. In Codex and Claude Code, they stay on your computer. Your writing samples and style measurements stay with you.
+The AI you already use does the rewriting. Your samples, their author labels and measured style values are saved in a “NijiLingo” folder in your own Google Drive. Without Drive, they stay in the chat you’re using. Codex and Claude Code share a sample library on your computer. The local MCP server passes the selected examples, author labels and style measurements to the AI you use.
 
 Once you’ve chosen a final draft, you’ll see “How was this draft?” You can skip this question. Only when you press “Send my feedback” do we receive your rating, reasons, document type and version number. Your draft and name never reach us.
 
@@ -279,20 +286,19 @@ Papers, job or school applications, business reports, and posts for X, Instagram
 
 For a ZIP attached in ChatGPT or Claude, follow “入れたとき” in SKILL.md.
 
-For Codex and Claude Code, follow these steps even if the skill is already installed. Use Node.js 22 or later.
+For Codex and Claude Code, use these steps to install or update. Use Node.js 22 or later. Include `--mcp` only when the user requests local MCP registration for this app. Omit it for a skill-only request.
 
 1. Get `nijilingo-style.zip` and `nijilingo-style.zip.sha256` from the [latest release](https://github.com/Kohei25-gif/nijilingo-style/releases/latest). If the user supplied a local ZIP, use it and the matching checksum file beside it.
 2. Verify the ZIP’s SHA-256 before extracting it to a temporary directory. If it does not match, stop and ask for both files from the same release.
 3. Run this command once from the extraction directory. For Claude Code, replace `codex` with `claude-code`. For Japanese, replace `en` with `ja`.
 
    ```sh
-   node nijilingo-style/scripts/install.mjs --to codex --lang en
+   node nijilingo-style/scripts/install.mjs --to codex --lang en --mcp
    ```
 
 4. **Return only the output, verbatim, including line breaks.** On success, the installer prints the welcome message from SKILL.md. On failure, it prints where it stopped and what to do next. Do not add an introduction or status report.
 
 - **ChatGPT and Claude settings** — Upload and enable `nijilingo-style.zip` under Skills. If the user must do this, explain that step and how to start.
-- **Plugin hosts such as Dot** — Use `nijilingo-style-plugin.zip`. Setup points to `skills/nijilingo-style/SKILL.md`.
 
 ---
 

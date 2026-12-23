@@ -1,6 +1,6 @@
 # NijiLingo Style の見本
 
-見本にした書類や投稿は、貼った物も添付した物もドライブで指定した物も、名義と本文、文ごとの役目、書き方を数えた値を、ご本人の Google ドライブの「NijiLingo」フォルダに保存します。ドライブをつないでいないときは、使っているチャットの作業場所だけに置きます。Codex と Claude Code では、ご本人のパソコンの中に置きます。見本の文章や、書き方を数えた値は運営に届きません。
+見本にした書類や投稿は、貼った物も添付した物もドライブで指定した物も、名義と本文、文ごとの役目、書き方を数えた値を、ご本人の Google ドライブの「NijiLingo」フォルダに保存します。ドライブをつないでいないときは、使っているチャットの作業場所だけに置きます。Codex と Claude Code は同じパソコンにある見本を共有します。ローカル MCP サーバーは、選んだ例文と名義、書き方を数えた値を、お使いの AI に渡します。見本の文章や、書き方を数えた値は運営に届きません。
 
 ## 原稿の評価（任意）
 
@@ -12,7 +12,7 @@
 
 ## Writing samples
 
-For each document or post you register as a sample, whether pasted, attached or selected on Drive, NijiLingo Style saves the author label, the text, the role of each sentence and the style measurements in the “NijiLingo” folder on your Google Drive. If Drive isn’t connected, they stay in the workspace of the chat you’re using. In Codex and Claude Code, they stay on your own computer. Your writing samples and style measurements stay with you.
+For each document or post you register as a sample, whether pasted, attached or selected on Drive, NijiLingo Style saves the author label, the text, the role of each sentence and the style measurements in the “NijiLingo” folder on your Google Drive. If Drive isn’t connected, they stay in the workspace of the chat you’re using. Codex and Claude Code share a sample library on your computer. The local MCP server passes the selected examples, author labels and style measurements to the AI you use.
 
 ## Optional draft feedback
 
