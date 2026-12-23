@@ -71,7 +71,11 @@ zip は要りません。次の文を貼って送るだけです。Node.js 22 �
 - 変えた所は、前と後を並べて見られます。
 - 数字、名前、文献の番号はそのまま残します。
 
-原稿がないときは、要点を貼って「この要点から応募書類を書いて」と頼めます。もう少し動かしたいときは「もっと自分の書き方に寄せる」「もう少し元の原稿に近づける」と送ります。
+原稿がないときは、要点を貼って「この要点から報告書を書いて」と頼めます。
+
+応募書類なら、求人の文を貼って「この求人に出す応募書類を書いて」だけでも書けます。前に渡した応募書類から、その求人につながる経歴を選んで使います。足りないことは、書く前に聞きます。
+
+もう少し動かしたいときは「もっと自分の書き方に寄せる」「もう少し元の原稿に近づける」と送ります。
 
 ### 気に入ったら採用する
 
@@ -209,7 +213,11 @@ Say this in the chat
 - You see every change, before and after.
 - Numbers, names and citation numbers stay as they are.
 
-No draft yet? Paste notes and say “Use these notes to write my application.” To move a result further, send “Make it sound more like me” or “Bring it closer to my original draft.”
+No draft yet? Paste notes and say “Use these notes to write my report.”
+
+For an application, pasting the job ad and saying “Write my application for this job” is enough: it picks the relevant experience from the applications you shared earlier, and asks you for anything missing before it writes.
+
+To move a result further, send “Make it sound more like me” or “Bring it closer to my original draft.”
 
 ### Accept what you like
 
