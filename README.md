@@ -54,7 +54,9 @@ Claude は無料プランでも使えます。ChatGPT の無料プランは、1 
 
 これまでに書いた論文、応募書類、報告書、X・Instagram・LinkedIn の投稿などを、チャットに添付するか貼り付けます。これが見本になります。日本語でも英語でもかまいません。
 
-目安は、同じ種類の文章を 3 本以上、合わせて 5,000 字くらいです。短い 1 本だけでは、まだあなたの書き方になりません。多いほど近づきます。
+**同じ種類の見本が多いほど、あなたの書き方をつかみやすくなります。** 報告書が 10 本あるなら、ぜひ 10 本とも渡してください。
+
+目安は同じ種類の文章を 3 本以上、合計で日本語なら約 8,000 字、英語なら約 4,000 語です。1 本から始めて、あとで追加することもできます。
 
 チャットに送る言葉
 
@@ -101,7 +103,9 @@ Claude は無料プランでも使えます。ChatGPT の無料プランは、1 
 
 ### 見本はどのくらい要りますか？
 
-同じ種類の文章を 3 本以上、合わせて 5,000 字くらいが目安です。論文なら 3 本、報告書や応募書類なら 5〜8 本、X の投稿なら 50 件くらいです。少なくても始められますが、1,000 字より少ないと、あなたらしさはあまり出ません。
+目安は同じ種類の文章を 3 本以上、合計で日本語なら約 8,000 字、英語なら約 4,000 語です。1 本から始めて、あとで追加することもできます。
+
+**目安を超えても、ぜひ追加してください。** たとえば、結論から書くのか、理由を並べてから結論を書くのか。見本が多いほど、いつもの話の進め方が見えてきます。
 
 ### 見本がなくても使えますか？
 
@@ -198,7 +202,9 @@ To install or update, paste and send this message. You don’t need the zip. It 
 
 Attach or paste papers, applications, reports or posts for X, Instagram and LinkedIn that you wrote yourself. These become your samples. English and Japanese both work.
 
-Aim for three or more pieces of the same kind, about 2,500 words in total. One short piece isn’t enough to sound like you yet. The more you share, the closer it gets.
+**The more samples of the same kind you share, the easier it is to capture your voice.** If you’ve written 10 reports, share all 10.
+
+A good starting point is three or more pieces totaling about 4,000 words in English or 8,000 characters in Japanese. You can start with one and add more anytime.
 
 Say this in the chat
 
@@ -245,7 +251,9 @@ Once you’ve chosen a final draft, you’ll see “How was this draft?” You c
 
 ### How many samples do I need?
 
-Aim for three or more pieces of the same kind, about 2,500 words in total. That’s roughly 3 papers, 5 to 8 reports or applications, or 50 posts on X. You can start with fewer, but below about 1,500 words very little of your style comes through.
+A good starting point is three or more pieces totaling about 4,000 words in English or 8,000 characters in Japanese. You can start with one and add more anytime.
+
+**Keep adding samples even after you reach that point.** Do you usually lead with your conclusion or build up to it one reason at a time? More examples help NijiLingo Style pick up on patterns like these.
 
 ### Can I use it without samples?
 
