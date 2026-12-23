@@ -75,11 +75,11 @@ Claude は無料プランでも使えます。ChatGPT の無料プランは、1 
 
 応募書類なら、求人の文を貼って「この求人に出す応募書類を書いて」だけでも書けます。前に渡した応募書類から、その求人につながる経歴を選んで使います。足りないことは、書く前に聞きます。
 
-本文の下で「もっと自分の書き方に寄せる」「もう少し元の原稿に近づける」「採用する」を選べます。ボタンがないときは、そのまま言葉で伝えてください。
+本文の下には、その文で使える選択肢が出ます。「今回は使うだけ」なら見本に加えません。「半分の長さに」「保護者向けに」など、言葉でも頼めます。
 
 ### 気に入ったら採用する
 
-できあがった文章も見本に加わります。使うほど、あなたの書き方に近づきます。
+「採用する」を選ぶと、その人やお店の見本に加わります。誰の名義か会話から分かれば、そのまま進みます。
 
 チャットに送る言葉
 
@@ -93,7 +93,7 @@ Claude は無料プランでも使えます。ChatGPT の無料プランは、1 
 
 ## データの置き場所
 
-書き換えるのは、あなたがふだん使っている AI です。渡した見本の文章と、書き方を数えた値は、あなたの Google ドライブの「NijiLingo」フォルダに保存されます。ドライブをつながないときは、使っているチャットの中だけに置きます。Codex と Claude Code では、お使いのパソコンの中に置きます。見本の文章や、書き方を数えた値は運営に届きません。
+書き換えるのは、あなたがふだん使っている AI です。見本の文章と名義、書き方を数えた値は、あなたの Google ドライブの「NijiLingo」フォルダに保存されます。ドライブをつながないときは、使っているチャットの中だけに置きます。Codex と Claude Code では、お使いのパソコンの中に置きます。見本の文章や、書き方を数えた値は運営に届きません。
 
 使う文章を決めたあとに「この文章はどうでしたか？」と聞きます。回答は任意です。「同意して評価を送る」を押したときだけ、評価と理由、文章の種類、版番号が運営に届きます。本文や名前は届きません。
 
@@ -219,11 +219,11 @@ No draft yet? Paste notes and say “Use these notes to write my report.”
 
 For an application, pasting the job ad and saying “Write my application for this job” is enough: it picks the relevant experience from the applications you shared earlier, and asks you for anything missing before it writes.
 
-Below the draft, choose “Make it sound more like me,” “Bring it closer to my original draft,” or “Accept this draft.” If you don’t see buttons, type your choice.
+The choices below each draft depend on what you can change. Choose “Use it without saving a sample” to keep it out of your samples. You can also type a request like “Cut it in half” or “Write it for parents.”
 
 ### Accept what you like
 
-The finished text joins your samples, so each one brings the next closer to your style.
+Choose “Accept this draft” to add it to the samples for the person or business you’re writing for. The AI asks who that is only when the conversation leaves it unclear.
 
 Say this in the chat
 
@@ -237,7 +237,7 @@ Say this in the chat
 
 ## Where your data lives
 
-The AI you already use does the rewriting. Your writing samples and measured style values are saved in a “NijiLingo” folder in your own Google Drive. Without Drive, they stay in the chat you’re using. In Codex and Claude Code, they stay on your computer. Your writing samples and style measurements stay with you.
+The AI you already use does the rewriting. Your samples, their author labels and measured style values are saved in a “NijiLingo” folder in your own Google Drive. Without Drive, they stay in the chat you’re using. In Codex and Claude Code, they stay on your computer. Your writing samples and style measurements stay with you.
 
 Once you’ve chosen a final draft, you’ll see “How was this draft?” You can skip this question. Only when you press “Send my feedback” do we receive your rating, reasons, document type and version number. Your draft and name never reach us.
 
